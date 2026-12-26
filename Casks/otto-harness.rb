@@ -1,6 +1,6 @@
 cask "otto-harness" do
-  version "2.4.0"
-  sha256 "f038e1da15dcd013450082ac680865a3298f86c178d3f29607750005d94c2880"
+  version "3.0.0"
+  sha256 "d60ec6e24c19bbc79ffde3525d4e0cbd00201f9b25739c7b8b86b4c99c826017"
 
   url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/Otto-#{version}.zip"
   name "Otto"
@@ -12,7 +12,6 @@ cask "otto-harness" do
 
   app "Otto.app"
   binary "#{appdir}/Otto.app/Contents/MacOS/otto"
-  binary "#{appdir}/Otto.app/Contents/MacOS/otto", target: "macos-harness"
 
   uninstall quit: "io.github.therogue76.macos-harness"
 
@@ -20,15 +19,12 @@ cask "otto-harness" do
     "~/.config/otto",
     "~/Library/Application Support/otto",
     "~/Library/Logs/otto",
-    "~/.config/macos-harness",
-    "~/Library/Application Support/macos-harness",
-    "~/Library/Logs/macos-harness",
     "~/Library/Preferences/io.github.therogue76.macos-harness.plist",
   ]
 
   caveats <<~EOS
     Run `otto doctor`, grant the two permissions from the menu bar icon, then
     connect your agent with `otto setup claude` (or codex, cursor, gemini,
-    opencode or pi). `macos-harness` still works as another name for `otto`.
+    opencode or pi).
   EOS
 end

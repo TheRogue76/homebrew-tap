@@ -1,23 +1,22 @@
 class OttoHarness < Formula
   desc "Lets coding agents see and operate Linux desktop apps and Android devices"
   homepage "https://github.com/TheRogue76/otto-harness"
-  version "2.4.0"
+  version "3.0.0"
   license "MIT"
 
   on_intel do
     url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/otto-harness-#{version}-linux-x86_64.tar.gz"
-    sha256 "324dc57d905dd267a8cf2706bdf76c3a8a07904b0b5a4e1b531692f52db8816f"
+    sha256 "6e41a8ae9b866f53b80ffc0b4525b0892ea767217e1da38ae2431d8be4a1ed6e"
   end
   on_arm do
     url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/otto-harness-#{version}-linux-aarch64.tar.gz"
-    sha256 "d64832103197856c1e3ff21ebde60f6893e4ec9deff29e9e21bc447ad14fe0f0"
+    sha256 "99f59ddfa82f8c8d53abf385023ee497252f61a9e4b94ebece76448d4c17d60c"
   end
 
   depends_on :linux
 
   def install
     prefix.install "bin", "libexec", "share"
-    bin.install_symlink "otto" => "macos-harness"
   end
 
   def caveats
