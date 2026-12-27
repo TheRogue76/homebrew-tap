@@ -1,6 +1,6 @@
 cask "otto-harness@rc" do
-  version "3.1.0-alpha.7"
-  sha256 "dba4063910e366022843472673cf2682460a65226411641d1349b8d562d2b110"
+  version "3.1.0-alpha.8"
+  sha256 "128960394c7d6b4341b0e2b2766b620476b61440aa83b135add9ba5d49b9f608"
 
   url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/Otto-#{version}.zip"
   name "Otto"
