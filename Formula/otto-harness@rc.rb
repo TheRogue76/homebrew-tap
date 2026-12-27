@@ -1,16 +1,16 @@
 class OttoHarnessATRc < Formula
   desc "Lets coding agents see and operate Linux desktop apps and Android devices"
   homepage "https://github.com/TheRogue76/otto-harness"
-  version "3.1.0-alpha.8"
+  version "3.1.0-alpha.9"
   license "MIT"
 
   on_intel do
     url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/otto-harness-#{version}-linux-x86_64.tar.gz"
-    sha256 "52efc8db49f9e7f006ae04d67f4329405eea09fc432f585c768c16e52b2ec0c5"
+    sha256 "3ef9cfe45938af72ca07d25829186340eef8cf610e69e73a5e1bf270d67bfa60"
   end
   on_arm do
     url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/otto-harness-#{version}-linux-aarch64.tar.gz"
-    sha256 "6a32aec27a0ec2353b7902860f162df3d75bd274fea936f0a469a8a306124fdd"
+    sha256 "51a35690ce6aeb71f84ab9c31576e847489050627498151f1d26fb38548fd3bf"
   end
 
   depends_on :linux
