@@ -1,6 +1,6 @@
 cask "otto-harness@rc" do
-  version "3.1.0-alpha.10"
-  sha256 "b89d6b3503c57040577d4eece1f99780727e915b4ccd033dec32112a94f63bd2"
+  version "3.1.0-alpha.11"
+  sha256 "617f3c9ad5932b241d958404df72a0563e9732b8aef1a06c305f03fa84ef88ba"
 
   url "https://github.com/TheRogue76/otto-harness/releases/download/v#{version}/Otto-#{version}.zip"
   name "Otto"
@@ -23,8 +23,8 @@ cask "otto-harness@rc" do
   ]
 
   caveats <<~EOS
-    Run `otto doctor`, grant the two permissions from the menu bar icon, then
-    connect your agent with `otto setup claude` (or codex, cursor, gemini,
-    opencode or pi).
+    Open Otto once and choose Open when macOS asks, then grant the two permissions
+    from its menu bar icon. `otto doctor` checks them. Connect your agent with
+    `otto setup claude` (or codex, cursor, gemini, opencode or pi).
   EOS
 end
